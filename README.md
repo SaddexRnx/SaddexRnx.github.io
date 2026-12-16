@@ -1,8 +1,8 @@
-# saddexrnx.github.io
+# sdxrnx.xyz
 
 My portfolio, built as a music rack you can play. Every project is a module: plug in a cable, it lights up and joins a lo-fi Algerian beat. There are five secrets in it.
 
-**[Play it at saddexrnx.github.io](https://saddexrnx.github.io)**
+**[Play it at sdxrnx.xyz](https://sdxrnx.xyz)**
 
 ![The rack](preview.jpg)
 
