@@ -12,7 +12,7 @@ const PROJECTS=[
    "web",
    "files"
   ],
-  "live": "https://toolt.sdxrnx.workers.dev",
+  "live": "https://toolt.sdxrnx.xyz",
   "part": "Darbuka",
   "color": "red",
   "span": 4,
@@ -35,7 +35,7 @@ const PROJECTS=[
   "tags": [
    "data"
   ],
-  "live": "",
+  "live": "https://sift.sdxrnx.xyz",
   "part": "Shaker and marimba",
   "color": "green",
   "span": 3,
@@ -85,7 +85,7 @@ const PROJECTS=[
   "tags": [
    "web"
   ],
-  "live": "",
+  "live": "https://tabbankruptcy.sdxrnx.xyz",
   "part": "Bass",
   "color": "mustard",
   "span": 2,
@@ -132,7 +132,7 @@ const PROJECTS=[
   "tags": [
    "web"
   ],
-  "live": "",
+  "live": "https://redditpt.sdxrnx.xyz",
   "part": "Mandole",
   "color": "ink",
   "span": 3,
@@ -155,7 +155,7 @@ const PROJECTS=[
    "ai",
    "data"
   ],
-  "live": "",
+  "live": "https://aitools.sdxrnx.xyz",
   "part": "Qanun",
   "color": "steel",
   "span": 3,
@@ -179,7 +179,7 @@ const PROJECTS=[
    "web",
    "video"
   ],
-  "live": "",
+  "live": "https://tooltik.sdxrnx.xyz",
   "part": "Drums and riq",
   "color": "red",
   "span": 2,
