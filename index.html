@@ -117,8 +117,10 @@ header p{margin:0;max-width:49ch;color:var(--soft);text-wrap:pretty}
 .drum:focus-visible{outline:3px solid #7b2a12}
 .morse{right:22px}
 #loose{position:absolute;left:0;top:0;width:60px;height:60px;margin:-30px 0 0 -30px;border:0;background:none;z-index:7;cursor:grab;touch-action:none;border-radius:50%}
+@media(min-width:1021px) and (max-width:1179px){.mod[style*="--s:2"] h2{font-size:16px;margin:4px 26px 4px 4px}}
 @media(max-width:1020px){.bay{grid-template-columns:repeat(6,minmax(0,1fr))}.mod{--s:3!important}.amp,.contact,.vault{--s:6!important}}
 @media(max-width:620px){.bay{grid-auto-flow:dense}.rack{padding:12px 9px;border-radius:0}.bay{padding:12px 3px;gap:14px 3px}.mod{padding:11px 8px 8px;min-height:236px}.mod:not(.amp,.topics,.tuner,.contact,.vault) .knob{display:none}.amp,.topics,.tuner,.w4{--s:6!important}.amp{order:-1}.topics,.tuner{order:1}.contact,.vault{order:2}.mod h2{font-size:19px;margin:2px 32px 3px 8px}.mod p{font-size:14px;margin:0 6px 8px 8px}.lamp{right:13px;top:9px;width:22px;height:22px}.screen{min-height:82px}.jack{width:42px;height:46px}.push{padding:0 11px}.scr.b{display:none}.topics{min-height:200px}.tuner{min-height:230px}.tubes{gap:5px}.tube{width:26px}.ampmid{gap:8px}.mod .word{margin-left:10px}.cap{flex-basis:66px}.contact .big{gap:8px}.big .push{padding:10px 11px;font-size:18px}.tj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.mod:not(.w4,.amp,.topics,.tuner,.contact,.vault) h2{font-size:15px;margin:4px 30px 4px 3px}}
 </style>
 <section class="rack" id="rack" aria-label="Project rack"><div class="bay" id="bay"></div></section>
 <div style="height:70px"></div>
