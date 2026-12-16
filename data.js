@@ -149,7 +149,7 @@ const PROJECTS=[
  {
   "repo": "sdxrnx-AI-Tools-Directory",
   "name": "AI Tools Directory",
-  "line": "3,200 AI tools by what they do",
+  "line": "25,000 AI tools by what they do",
   "lang": "Markdown",
   "tags": [
    "ai",
@@ -159,9 +159,9 @@ const PROJECTS=[
   "part": "Qanun",
   "color": "steel",
   "span": 3,
-  "text": "A list of about 3,200 AI tools in 14 categories, arranged by what they do. I keep it clean with a small script that removes duplicates and dead entries.",
+  "text": "A searchable list of about 25,000 AI tools in 14 categories, arranged by what they do. About 2,900 have a direct link, and the rest open a web search.",
   "facts": [
-   "About 3,200 tools",
+   "About 25,000 tools",
    "14 categories",
    "Menus in six languages"
   ],
