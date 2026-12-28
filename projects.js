@@ -1,6 +1,28 @@
 // Every project, its mark and its own colours. K is the main colour of a mark, A its accent.
 const P=[
  {
+  "id": "wagfa",
+  "mark": "<g transform=\"translate(-8.2 -8.2) scale(.4545)\"><path d=\"M128 74.35C110.24 74.35 103.31 92.51 97.77 106.28C93.99 115.66 90.21 125.03 86.44 134.41C85.86 135.84 81.31 149.09 77.71 149.09C73.52 149.09 72.11 143.62 68.99 135.97C64.74 125.55 60.47 115.14 56.23 104.72C49.77 88.89 42.56 73.89 22.9 73.89C21.88 73.89 20.84 73.89 19.82 73.89C18.83 73.89 18 74.72 18 75.71C18 83.13 18 90.53 18 97.95C18 98.89 18.42 99.41 19.3 99.77C25.11 102.48 29.28 106.78 31.75 112.79C37.04 125.63 42.35 138.49 47.64 151.33C53.16 164.74 60.21 181.65 77.32 181.65C90.81 181.65 99.09 169.09 103.62 157.97C109.28 144.12 114.9 130.29 120.55 116.44C121.72 113.6 123.78 107.09 128 107.09C132.22 107.09 134.28 113.6 135.45 116.44C141.1 130.29 146.72 144.12 152.38 157.97C156.91 169.09 165.19 181.65 178.68 181.65C195.79 181.65 202.84 164.74 208.36 151.33C213.65 138.49 218.96 125.63 224.25 112.79C226.72 106.78 230.89 102.48 236.7 99.77C237.58 99.41 238 98.89 238 97.95C238 90.53 238 83.13 238 75.71C238 74.72 237.19 73.89 236.18 73.89C235.16 73.89 234.12 73.89 233.1 73.89C213.44 73.89 206.23 88.89 199.77 104.72C195.53 115.14 191.26 125.55 187.01 135.97C183.89 143.62 182.48 149.09 178.29 149.09C174.69 149.09 170.14 135.84 169.56 134.41C165.79 125.03 162.01 115.66 158.23 106.28C152.69 92.51 145.76 74.35 128 74.35Z\" fill=\"K\"/><circle cx=\"128\" cy=\"163.4\" r=\"18.1\" fill=\"A\"/></g>",
+  "name": "Wagfa",
+  "line": "My own business: order from your car",
+  "text": "Customers scan a QR code from their parking spot and order without an app. Their phone rings when it is ready. Made for cafés, bakeries and shops in Qatar.",
+  "live": "https://wagfa.app",
+  "accent": "#c9a24a",
+  "bg": "#841b22",
+  "ink": "#f6f1ea"
+ },
+ {
+  "id": "adela",
+  "mark": "<path d=\"M10.4 89.6L50 10.4L89.6 89.6M26.9 63.2H73.1\" fill=\"none\" stroke=\"K\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "name": "Adéla",
+  "line": "Freelance work: a model’s portfolio",
+  "text": "I designed and built the website of Adéla Hrnčálová, a model and actor. Her photos, awards and magazine stories in one place, and every collection has its own mood.",
+  "live": "https://adelahrncalova.netlify.app",
+  "accent": "#ffb454",
+  "bg": "#0a0807",
+  "ink": "#ffb454"
+ },
+ {
   "id": "kayn",
   "mark": "<path d=\"M22 20V43C22 61 38 72 50 84C62 72 78 61 78 43V20\" fill=\"none\" stroke=\"K\" stroke-width=\"15\"/><circle cx=\"50\" cy=\"39\" r=\"10.5\" fill=\"A\"/>",
   "name": "Kayn",

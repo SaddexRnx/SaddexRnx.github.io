@@ -1,5 +1,5 @@
 {
-const $=i=>document.getElementById(i),cv=$('c'),g=cv.getContext('2d',{alpha:false}),N=11,still=matchMedia('(prefers-reduced-motion:reduce)');
+const $=i=>document.getElementById(i),cv=$('c'),g=cv.getContext('2d',{alpha:false}),N=P.length+2,SP=10/(N-1),still=matchMedia('(prefers-reduced-motion:reduce)');
 const cl=(v,a=0,b=1)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t,sm=v=>(v=cl(v),v*v*(3-2*v)),rnd=n=>{const s=Math.sin(n*127.1+3.7)*43758.5453;return s-Math.floor(s)},TAU=Math.PI*2;
 const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mx=(a,b,t)=>[lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t)],rgb=(c,a=1)=>`rgba(${c[0]|0},${c[1]|0},${c[2]|0},${a})`;
 // Words
@@ -8,7 +8,7 @@ let goal=0,t=0,vel=0,shown=-1;
 document.querySelector('.me').innerHTML=mark(ME,'currentColor','#e8962a')+'<span>sdxrnx</span>';
 function words(){const w=W[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
  const tg=`<a class="go" href="https://t.me/Saddex_x" target="_blank" rel="noopener"><span>Telegram</span><bdi>@Saddex_x</bdi></a><a href="https://github.com/SaddexRnx" target="_blank" rel="noopener">${w.me}</a>`;
- $('m').innerHTML=`<section class="stop"><h1>${w.name||'Saddek Renane'}</h1><p class="lead">${w.hi}</p></section>`+P.map(p=>{const q=w.p?w.p[p.id]:[p.line,p.text];return `<section class="stop"><h2 class="n"><i style="background:${p.bg}">${mark(p)}</i><bdi>${p.name}</bdi></h2><h3>${q[0]}</h3><p>${q[1]}</p><div class="a">${p.live?`<a class="go" href="${p.live}" target="_blank" rel="noopener"><span>${w.open}</span><bdi>${p.name}</bdi></a>`:''}<a href="https://github.com/SaddexRnx/${p.repo}" target="_blank" rel="noopener">${w.code}</a></div></section>`}).join('')+`<section class="stop"><h2>${w.end}</h2><p class="lead">${w.ask}</p><div class="a">${tg}</div></section>`;
+ $('m').innerHTML=`<section class="stop"><h1>${w.name||'Saddek Renane'}</h1><p class="lead">${w.hi}</p></section>`+P.map(p=>{const q=w.p?w.p[p.id]:[p.line,p.text];return `<section class="stop"><h2 class="n"><i style="background:${p.bg}">${mark(p)}</i><bdi>${p.name}</bdi></h2><h3>${q[0]}</h3><p>${q[1]}</p><div class="a">${p.live?`<a class="go" href="${p.live}" target="_blank" rel="noopener"><span>${w.open}</span><bdi>${p.name}</bdi></a>`:''}${p.repo?`<a href="https://github.com/SaddexRnx/${p.repo}" target="_blank" rel="noopener">${w.code}</a>`:''}</div></section>`}).join('')+`<section class="stop"><h2>${w.end}</h2><p class="lead">${w.ask}</p><div class="a">${tg}</div></section>`;
  document.querySelectorAll('.city').forEach((e,i)=>e.textContent=w.city[i]);$('nx').children[0].ariaLabel=w.back;
  document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));shown=-1;btn()}
 const btn=()=>{const w=W[lang],b=$('nx').children;b[0].disabled=goal<=0;b[1].firstChild.textContent=goal<=0?w.first:goal>=N-1?w.again:w.next};
@@ -165,10 +165,10 @@ function frame(now){requestAnimationFrame(frame);let dt=Math.min(.05,(now-last)/
 function draw(dt,RM){
  if(!RM)T+=dt;
  // travel: the caravan has to stand up before it walks
- const up=1-Math.max(...herd.map(c=>c.k)),pT=t;if(RM){t=goal;vel=0}else if(drag){t+=(cl(drag.t,-.15,N-.85)-t)*Math.min(1,dt*14);vel=0}else{const d=goal-t,far=Math.max(1,Math.abs(d)*.95),mxv=.62*far*sm(up*1.5),wa=cl(d*2.3,-mxv,mxv);vel+=cl(wa-vel,-1.5*far*dt,1.5*far*dt);if(Math.abs(d)<.0008&&Math.abs(vel)<.004){t=goal;vel=0}else t+=vel*dt}
- const dx=(t-pT)*ST,sp=Math.abs(dx)/Math.max(dt,.001),mv=!RM&&(sp>6||Math.abs(goal-t)>.03);rush+=((Math.abs(goal-t)>.3&&!drag?1:0)-rush)*Math.min(1,dt*2);
- const near=cl(Math.round(t),0,N-1),vis=Math.abs(goal-t)<.42?goal:-1;if(vis!==shown){shown=vis;[...$('m').children].forEach((s,i)=>{s.classList.toggle('on',i===vis);s.classList.toggle('past',i<goal);s.inert=i!==vis})}
- const nt=sm((t-5.9)/1.1),day=1-sm((t-5.4)/.9),dark=t>5.55;document.body.style.setProperty('--t',dark?'#fff8ec':'#2c1420');document.body.style.setProperty('--b',dark?'#2a2458':'#fff6e6');document.body.classList.toggle('night',t>6.3);$('orb').style.insetInlineStart=cl(t/(N-1))*100+'%';
+ const up=1-Math.max(...herd.map(c=>c.k)),pT=t;if(RM){t=goal*SP;vel=0}else if(drag){t+=(cl(drag.t,-.15,10.15)-t)*Math.min(1,dt*14);vel=0}else{const d=goal*SP-t,far=Math.max(1,Math.abs(d)*.95),mxv=.62*far*sm(up*1.5),wa=cl(d*2.3,-mxv,mxv);vel+=cl(wa-vel,-1.5*far*dt,1.5*far*dt);if(Math.abs(d)<.0008&&Math.abs(vel)<.004){t=goal*SP;vel=0}else t+=vel*dt}
+ const dx=(t-pT)*ST,sp=Math.abs(dx)/Math.max(dt,.001),mv=!RM&&(sp>6||Math.abs(goal*SP-t)>.03);rush+=((Math.abs(goal*SP-t)>.3&&!drag?1:0)-rush)*Math.min(1,dt*2);
+ const vis=Math.abs(goal*SP-t)<.42*SP?goal:-1;if(vis!==shown){shown=vis;[...$('m').children].forEach((s,i)=>{s.classList.toggle('on',i===vis);s.classList.toggle('past',i<goal);s.inert=i!==vis})}
+ const nt=sm((t-5.9)/1.1),day=1-sm((t-5.4)/.9),dark=t>5.55;document.body.style.setProperty('--t',dark?'#fff8ec':'#240e1a');document.body.style.setProperty('--b',dark?'#2a2458':'#fff6e6');document.body.classList.toggle('night',t>6.3);$('orb').style.insetInlineStart=cl(t/10)*100+'%';
  const L=light(t);g.setTransform(dp,0,0,dp,0,0);
  // sky
  let G=g.createLinearGradient(0,0,0,gT+20);G.addColorStop(0,rgb(L[0]));G.addColorStop(.58,rgb(L[1]));G.addColorStop(1,rgb(L[2]));g.fillStyle=G;g.fillRect(0,0,w,gT+24);
@@ -205,7 +205,7 @@ function draw(dt,RM){
  tent(T,L);
  // footprints and caravan
  while(prints.length>150)prints.shift();for(const p of prints){const x=p.x-t*ST;if(x>-20&&x<w+20){g.fillStyle=rgb(L[4],.32*p.a);g.beginPath();g.ellipse(x,p.y,6.5*U,2.2*U,0,0,TAU);g.fill()}}
- const cs=ph?U*.78:U*.86,sleep=nt>.75&&!mv&&!drag,dir=Math.abs(goal-t)>.12?Math.sign(goal-t):0;stay=dir||drag?0:stay+dt;
+ const cs=ph?U*.78:U*.86,sleep=nt>.75&&!mv&&!drag,dir=Math.abs(goal*SP-t)>.12?Math.sign(goal-t):0;stay=dir||drag?0:stay+dt;
  herd.forEach((c,i)=>{const sc=cs*[1,.95,.6][i];c.s=sc;c.x=cx+[ph?28:104*U,ph?-104:-154*U,ph?-193:-352*U][i];c.y=gy+[0,7*U,1*U][i];if(dir&&!drag)c.dr=dir;else if(stay>.7+i*.25)c.dr=1;const fd=c.dr;c.fl+=(fd-c.fl)*Math.min(1,dt*(9-i*1.5));if(Math.abs(c.fl)<.06)c.fl=.06*fd;
   const f0=Math.floor(c.ph);c.ph+=Math.abs(dx)/(132*sc)*c.fl*Math.sign(c.fl);c.wk+=((mv&&sp>3?1:0)-c.wk)*Math.min(1,dt*(mv?7:4.5));if(Math.floor(c.ph)>f0&&c.wk>.4)prints.push({x:c.x+t*ST+30*sc,y:c.y+2,a:1},{x:c.x+t*ST-50*sc,y:c.y+1,a:1});
   c.w8=sleep?(c.w8||0)+dt:0;const kt=sleep&&c.w8>.25+i*.55?1:0;c.k=RM?+(nt>.75):cl(c.k+(kt?dt/1.9:-dt/.75));const slT=c.k>.98&&c.w8>3.2+i*.8?1:0;c.sl+=((RM?+(nt>.75):slT)-c.sl)*Math.min(1,dt*(slT?1.5:6));
@@ -224,7 +224,7 @@ function draw(dt,RM){
  // keep it smooth on slow phones
  if(!RM&&dt>.026){if(++slow>70&&dpMax>1){dpMax=dpMax>1.3?1.25:1;slow=0;size()}}else if(slow>0)slow-=.5}
 // Travel
-const go=i=>{goal=cl(Math.round(i),0,N-1);btn();dirty=1};window.go=go;window.sc={at:v=>{t=goal=v;btn()},step:n=>{for(let i=0;i<n;i++)draw(1/60,false)},herd,water,get t(){return t}};
+const go=i=>{goal=cl(Math.round(i),0,N-1);btn();dirty=1};window.go=go;window.sc={at:v=>{goal=v;t=v*SP;btn()},step:n=>{for(let i=0;i<n;i++)draw(1/60,false)},herd,water,get t(){return t}};
 const[b1,b2]=$('nx').children;b1.onclick=()=>go(goal-1);b2.onclick=()=>go(goal>=N-1?0:goal+1);document.querySelector('.me').onclick=()=>go(0);
 const rtl=()=>document.documentElement.dir==='rtl',line=$('line'),pick=e=>{const r=line.getBoundingClientRect();let f=(e.clientX-r.left)/r.width;if(rtl())f=1-f;go(f*(N-1))};line.onpointerdown=e=>{line.setPointerCapture(e.pointerId);pick(e)};line.onpointermove=e=>{if(e.buttons)pick(e)};
 addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(goal+(rtl()?-d:d))}});
@@ -233,6 +233,6 @@ let lk=0;addEventListener('wheel',e=>{const v=Math.abs(e.deltaY)>Math.abs(e.delt
 let pd=null;const wet=(x,y,p,r)=>{if(rtl())x=w-x;for(const b of water)if(b.seen())b.drop(x,y,p,r)};
 addEventListener('pointerdown',e=>{if(e.target.closest('a,button,#line'))return;pd={x:e.clientX,y:e.clientY,t,lx:e.clientX};wet(e.clientX,e.clientY,2.2,2.8)});
 addEventListener('pointermove',e=>{if(e.clientY>wT&&e.clientY<wB&&!(e.pointerType==='touch'&&!pd))wet(e.clientX,e.clientY,.32,2);if(!pd)return;const d=(pd.x-e.clientX)*(rtl()?-1:1);if(pd.y>wT&&pd.y<wB&&e.pointerType!=='touch')return;if(!drag&&Math.abs(d)>12)drag={t};if(drag)drag.t=pd.t+cl(d/(w*(ph?.9:.5)),-1.1,1.1)});
-const end=e=>{if(drag){const d=drag.t-pd.t;drag=null;go(Math.abs(d)>.12?Math.round(pd.t)+Math.sign(d):goal)}pd=null};addEventListener('pointerup',end);addEventListener('pointercancel',end);
+const end=e=>{if(drag){const d=drag.t-pd.t;drag=null;go(Math.abs(d)>.12?Math.round(pd.t/SP)+Math.sign(d):goal)}pd=null};addEventListener('pointerup',end);addEventListener('pointercancel',end);
 addEventListener('resize',size);still.addEventListener('change',()=>dirty=1);words();size();document.fonts&&document.fonts.ready.then(()=>dirty=1);requestAnimationFrame(frame);
 }
