@@ -1,0 +1,34 @@
+<p align="center"><a href="README.md">English</a> · <b>العربية</b> · <a href="README.fr.md">Français</a></p>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+  <img src="docs/logo.svg" width="112" height="112" alt="sdxrnx.xyz logo">
+</picture>
+
+# sdxrnx.xyz
+
+<p dir="rtl"><b>موقعي الشخصي: جهاز موسيقي تستطيع العزف عليه.</b></p>
+
+<p><a href="https://sdxrnx.xyz"><b>افتح الموقع</b></a> &nbsp;|&nbsp; <a href="https://t.me/Saddex_x">تيليغرام</a></p>
+
+</div>
+
+<p align="center">
+  <img src="preview.jpg" width="100%" alt="الموقع">
+</p>
+
+<div dir="rtl">
+
+كل مشروع قطعة في الجهاز: صِل السلك فتضيء وتنضم إلى إيقاع جزائري هادئ. وفي الموقع خمسة أسرار.
+
+الموقع مكتوب بـ HTML وCSS وJavaScript فقط، دون تتبّع. نصوص المشاريع وروابطها في ملف `data.js`.
+
+## تواصل معي
+
+وجدت مشكلة أو عندك فكرة؟ راسلني على **[تيليغرام: ‎@Saddex_x](https://t.me/Saddex_x)**.
+
+من تطوير [Saddek Renane](https://github.com/SaddexRnx)، مطوّر جزائري يعيش في الدوحة.
+
+</div>

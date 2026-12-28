@@ -1,10 +1,25 @@
+<p align="center"><b>English</b> · <a href="README.ar.md">العربية</a> · <a href="README.fr.md">Français</a></p>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+  <img src="docs/logo.svg" width="112" height="112" alt="sdxrnx.xyz logo">
+</picture>
+
 # sdxrnx.xyz
 
-My portfolio, built as a music rack you can play. Every project is a module: plug in a cable, it lights up and joins a lo-fi Algerian beat. There are five secrets in it.
+<p><b>My portfolio: a music rack you can play.</b></p>
 
-**[Play it at sdxrnx.xyz](https://sdxrnx.xyz)**
+<p><a href="https://sdxrnx.xyz"><b>Open the site</b></a> &nbsp;|&nbsp; <a href="https://t.me/Saddex_x">Telegram</a></p>
 
-![The rack](preview.jpg)
+</div>
+
+<p align="center">
+  <img src="preview.jpg" width="100%" alt="The portfolio">
+</p>
+
+Every project is a module: plug in a cable, it lights up and joins a lo-fi Algerian beat. There are five secrets in it.
 
 Plain HTML, CSS and JavaScript. No framework, no build step, no tracking. GitHub Pages serves the `main` branch as it is.
 
@@ -24,4 +39,8 @@ To run it on your computer:
 python3 -m http.server 8000
 ```
 
-Something broken? [Open an issue](https://github.com/SaddexRnx/SaddexRnx.github.io/issues/new) or write to me on [Telegram](https://t.me/Saddex_x).
+## Contact
+
+Found a bug, or want to talk about it? Write to me on **[Telegram: @Saddex_x](https://t.me/Saddex_x)**.
+
+Built by [Saddek Renane](https://github.com/SaddexRnx), a developer from Algeria living in Doha.
