@@ -9,7 +9,7 @@
 
 # sdxrnx.xyz
 
-<p><b>Mon portfolio : un rack de musique à jouer.</b></p>
+<p><b>Mon portfolio : une marche dans un désert vivant.</b></p>
 
 <p><a href="https://sdxrnx.xyz"><b>Ouvrir le site</b></a> &nbsp;|&nbsp; <a href="https://t.me/Saddex_x">Telegram</a></p>
 
@@ -19,9 +19,9 @@
   <img src="preview.jpg" width="100%" alt="Le portfolio">
 </p>
 
-Chaque projet est un module : branchez un câble, il s’allume et rejoint un rythme algérien lo-fi. Il y a cinq secrets à trouver.
+Appuyez sur le bouton : une petite caravane de chameaux marche d’Alger, le matin, jusqu’à Doha, la nuit, avec un projet à chaque étape. Les chameaux se couchent quand il fait noir, et l’eau des lacs ondule quand on la touche.
 
-Du HTML, du CSS et du JavaScript, sans suivi. Les textes et les liens des projets sont dans `data.js`.
+Du HTML, du CSS et du JavaScript, sans suivi. Les textes et les liens des projets sont dans `projects.js` et `words.js`.
 
 ## Contact
 

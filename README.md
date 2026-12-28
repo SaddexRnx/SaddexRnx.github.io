@@ -9,7 +9,7 @@
 
 # sdxrnx.xyz
 
-<p><b>My portfolio: a music rack you can play.</b></p>
+<p><b>My portfolio: a walk across a living desert.</b></p>
 
 <p><a href="https://sdxrnx.xyz"><b>Open the site</b></a> &nbsp;|&nbsp; <a href="https://t.me/Saddex_x">Telegram</a></p>
 
@@ -19,19 +19,16 @@
   <img src="preview.jpg" width="100%" alt="The portfolio">
 </p>
 
-Every project is a module: plug in a cable, it lights up and joins a lo-fi Algerian beat. There are five secrets in it.
+Press the button and a small camel caravan walks from Algiers in the morning to Doha at night. There is one project at every stop. The camels lie down and sleep when it gets dark, and you can touch the lakes to make ripples. The site is in English, French and Arabic, and in Arabic the whole journey runs from right to left.
 
 Plain HTML, CSS and JavaScript. No framework, no build step, no tracking. GitHub Pages serves the `main` branch as it is.
 
 | File | What it holds |
 | --- | --- |
-| `data.js` | Project texts and links. This is the one to edit |
-| `app.js` | Cables, lamps and secrets |
-| `physics.js` | How the cables and bulbs move |
-| `audio.js`, `audio/` | The music |
-| `screens.js` | The small animated screens |
-
-Project dates come live from the GitHub API. A new public repo with the topic `portfolio` gets its own module, and the topics `ai`, `web`, `video` and `data` add it to those groups.
+| `projects.js` | Project names, links and logos, with the English texts |
+| `words.js` | The French and Arabic texts, and every button |
+| `scene.js` | The desert: sky, dunes, water, camels, birds and the walk itself |
+| `privacy/` | Privacy page for Algerio |
 
 To run it on your computer:
 
