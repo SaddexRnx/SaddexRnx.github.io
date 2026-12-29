@@ -7,6 +7,7 @@ const P=[
   "line": "My own business: order from your car",
   "text": "Customers scan a QR code from their parking spot and order without an app. Their phone rings when it is ready. Made for cafés, bakeries and shops in Qatar.",
   "live": "https://wagfa.app",
+  "more": ["wagfa-phone", "wagfa-ring", "wagfa-loyalty"],
   "accent": "#c9a24a",
   "bg": "#841b22",
   "ink": "#f6f1ea"
@@ -36,6 +37,20 @@ const P=[
   "num": "69",
   "unit": "wilayas",
   "on": "Android"
+ },
+ {
+  "id": "wilayas",
+  "mark": "<rect x=\"7\" y=\"24\" width=\"86\" height=\"52\" rx=\"11\" fill=\"A\" stroke=\"K\" stroke-width=\"8\"/><text x=\"50\" y=\"64\" text-anchor=\"middle\" font-family=\"Gabarito,sans-serif\" font-weight=\"900\" font-size=\"40\" fill=\"K\">69</text>",
+  "name": "Wilayas",
+  "line": "Every address in Algeria",
+  "text": "69 wilayas, 1,541 communes and their postal codes, in Arabic and Latin letters. Search the map, or put the lists on your own site with the free API.",
+  "live": "https://wilayas.sdxrnx.xyz",
+  "accent": "#ffc928",
+  "bg": "#ffffff",
+  "ink": "#1c1d22",
+  "num": "1,541",
+  "unit": "communes",
+  "on": "Web"
  },
  {
   "id": "toolt",

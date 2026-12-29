@@ -27,7 +27,7 @@
 
 ## تواصل معي
 
-وجدت مشكلة أو عندك فكرة؟ راسلني على **[تيليغرام: ‎@Saddex_x](https://t.me/Saddex_x)**.
+وجدت مشكلة أو عندك فكرة؟ راسلني على **[تيليغرام: ‎@Saddex_x](https://t.me/Saddex_x)** أو على [renanesaddek@gmail.com](mailto:renanesaddek@gmail.com).
 
 من تطوير [Saddek Renane](https://github.com/SaddexRnx)، مطوّر جزائري يعيش في الدوحة.
 

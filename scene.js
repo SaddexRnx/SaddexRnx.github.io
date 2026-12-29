@@ -4,14 +4,19 @@ const cl=(v,a=0,b=1)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t,sm=v=>(v=cl(v),v*v*(
 const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mx=(a,b,t)=>[lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t)],rgb=(c,a=1)=>`rgba(${c[0]|0},${c[1]|0},${c[2]|0},${a})`;
 // Words
 let lang='en';try{lang=localStorage.getItem('sdx-lang')||(navigator.language||'en').slice(0,2)}catch(e){}if(!W[lang])lang='en';
-let goal=0,t=0,vel=0,shown=-1;
+let goal=0,t=0,vel=0,shown=-1,show;const D=$('d'),MAIL='renanesaddek@gmail.com';
 document.querySelector('.me').innerHTML=mark(ME,'currentColor','#e8962a')+'<span>sdxrnx</span>';
 function words(){const w=W[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
- const tg=`<a class="go" href="https://t.me/Saddex_x" target="_blank" rel="noopener"><span>Telegram</span><bdi>@Saddex_x</bdi></a><a href="https://github.com/SaddexRnx" target="_blank" rel="noopener">${w.me}</a>`;
- $('m').innerHTML=`<section class="stop"><h1>${w.name||'Saddek Renane'}</h1><p class="lead">${w.hi}</p></section>`+P.map(p=>{const q=w.p?w.p[p.id]:[p.line,p.text];return `<section class="stop"><h2 class="n"><i style="background:${p.bg}">${mark(p)}</i><bdi>${p.name}</bdi></h2><h3>${q[0]}</h3><p>${q[1]}</p><div class="a">${p.live?`<a class="go" href="${p.live}" target="_blank" rel="noopener"><span>${w.open}</span><bdi>${p.name}</bdi></a>`:''}${p.repo?`<a href="https://github.com/SaddexRnx/${p.repo}" target="_blank" rel="noopener">${w.code}</a>`:''}</div></section>`}).join('')+`<section class="stop"><h2>${w.end}</h2><p class="lead">${w.ask}</p><div class="a">${tg}</div></section>`;
+ const to=(u,n,c='go')=>`<a class="${c}" href="${u}" target="_blank" rel="noopener">${n}</a>`,say=p=>w.p?w.p[p.id]:[p.line,p.text],name=p=>`<h2 class="n"><i style="background:${p.bg}">${mark(p)}</i><bdi>${p.name}</bdi></h2>`,open_=p=>to(p.live,`<span>${w.open}</span><bdi>${p.name}</bdi>`),pic=(f,n)=>`<img src="shots/${f}.webp" width="1120" height="700" alt="${w.pic} ${n}" loading="lazy" decoding="async">`;
+ $('m').innerHTML=`<section class="stop"><h1>Saddek Renane</h1><p class="lead">${w.hi}</p><div class="a"><button class="go" type="button" data-all>${w.all}</button><button type="button" data-go="${N-1}">${w.work}</button></div></section>`+P.map((p,i)=>`<section class="stop">${name(p)}<h3>${say(p)[0]}</h3><p>${say(p)[1]}</p><div class="a">${open_(p)}${w.s[p.id]?`<button type="button" data-story="${i}">${w.story}</button>`:''}${p.repo?to('https://github.com/SaddexRnx/'+p.repo,w.code,''):''}</div><button class="shot" type="button" data-story="${i}">${pic(p.id,p.name)}</button></section>`).join('')+`<section class="stop"><h2>${w.end}</h2><p class="lead">${w.ask}</p><div class="a">${to('https://t.me/Saddex_x','<span>Telegram</span><bdi>@Saddex_x</bdi>')}<a href="mailto:${MAIL}?subject=${encodeURIComponent(w.subject)}"><bdi>${MAIL}</bdi></a>${to('https://github.com/SaddexRnx',w.me,'')}</div></section>`;
+ const close=`<button class="x" type="button" data-close aria-label="${w.close}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 5l14 14M19 5 5 19"/></svg></button>`;
+ show=i=>{const p=P[i];D.className=p?'one':'';D.setAttribute('aria-label',p?p.name:w.all);D.innerHTML=p?`<div class="top">${name(p)}${close}</div><p class="lead">${say(p)[0]}</p>${pic(p.id,p.name)}${w.s[p.id]?`<div class="story">${w.s[p.id].map((q,j)=>`<div><h3>${w.h[j]}</h3><p>${q}</p></div>`).join('')}</div>`:`<p>${say(p)[1]}</p>`}${(p.more||[]).map(m=>pic(m,p.name)).join('')}<div class="a">${open_(p)}</div>`:`<div class="top"><h2>${w.all}</h2>${close}</div><div class="grid">${P.map((p,i)=>`<button type="button" data-go="${i+1}">${pic(p.id,p.name)}<span class="n"><i style="background:${p.bg}">${mark(p)}</i><bdi>${p.name}</bdi></span><span>${say(p)[0]}</span></button>`).join('')}</div>`;if(!D.open)D.showModal();D.scrollTop=0};
+ if(D.open)D.close();$('al').lastChild.textContent=w.all;$('al').ariaLabel=w.all;
  document.querySelectorAll('.city').forEach((e,i)=>e.textContent=w.city[i]);$('nx').children[0].ariaLabel=w.back;
- document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));shown=-1;btn()}
-const btn=()=>{const w=W[lang],b=$('nx').children;b[0].disabled=goal<=0;b[1].firstChild.textContent=goal<=0?w.first:goal>=N-1?w.again:w.next};
+ document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));shown=-1;btn();fit()}
+// On a very short phone the picture has no room: it stays in the panel.
+const fit=()=>document.querySelectorAll('.shot').forEach(e=>{e.classList.remove('no');e.classList.toggle('no',innerWidth<=700&&e.clientHeight<70)});
+const btn=()=>{const w=W[lang],b=$('nx').children;b[0].disabled=goal<=0;b[2].firstChild.textContent=goal<=0?w.first:goal>=N-1?w.again:w.next};
 $('lang').onclick=e=>{const l=e.target.dataset.l;if(l){lang=l;try{localStorage.setItem('sdx-lang',l)}catch(e){}words();dirty=1}};
 // Light through the day: sky top, middle, horizon, lit sand, shaded sand, ground
 const K=[[0,'#9fd0df','#d3e7e1','#ffe2bd','#f5cd9b','#c88f6c','#eebf8a'],[2.5,'#79c0dc','#b8dfe2','#fbeac8','#f6ca88','#cc8a55','#efbb78'],[4.2,'#94c4cd','#efd9b0','#ffc583','#f3ad66','#b56547','#e59d59'],[5.1,'#f3c795','#fab06d','#ff8d4d','#ee8d4b','#93433f','#d47a45'],[6,'#33295f','#8a3f70','#ff8a5e','#c05f5c','#5a2c56','#9c4c58'],[7,'#121641','#27306b','#6a5593','#585290','#2a2a60','#474580'],[8.5,'#0a1032','#152150','#33457f','#414c86','#1c2450','#323c72'],[10,'#0b1236','#1b2759','#54508e','#474c88','#20264f','#373e74']].map(k=>[k[0],...k.slice(1).map(hx)]);
@@ -223,16 +228,18 @@ function draw(dt,RM){
  for(const c of herd){c.w8=c.w8||0}
  // keep it smooth on slow phones
  if(!RM&&dt>.026){if(++slow>70&&dpMax>1){dpMax=dpMax>1.3?1.25:1;slow=0;size()}}else if(slow>0)slow-=.5}
+// Panels
+document.addEventListener('click',e=>{const q=e.target.closest('[data-go],[data-story],[data-all],[data-close]'),o=q&&q.dataset;if(e.target===D||o&&'close' in o)D.close();else if(!o)return;else if(o.go){if(D.open)D.close();go(+o.go)}else show(o.story)});
 // Travel
 const go=i=>{goal=cl(Math.round(i),0,N-1);btn();dirty=1};window.go=go;window.sc={at:v=>{goal=v;t=v*SP;btn()},step:n=>{for(let i=0;i<n;i++)draw(1/60,false)},herd,water,get t(){return t}};
-const[b1,b2]=$('nx').children;b1.onclick=()=>go(goal-1);b2.onclick=()=>go(goal>=N-1?0:goal+1);document.querySelector('.me').onclick=()=>go(0);
+const[b1,,b2]=$('nx').children;b1.onclick=()=>go(goal-1);b2.onclick=()=>go(goal>=N-1?0:goal+1);document.querySelector('.me').onclick=()=>go(0);
 const rtl=()=>document.documentElement.dir==='rtl',line=$('line'),pick=e=>{const r=line.getBoundingClientRect();let f=(e.clientX-r.left)/r.width;if(rtl())f=1-f;go(f*(N-1))};line.onpointerdown=e=>{line.setPointerCapture(e.pointerId);pick(e)};line.onpointermove=e=>{if(e.buttons)pick(e)};
-addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(goal+(rtl()?-d:d))}});
-let lk=0;addEventListener('wheel',e=>{const v=Math.abs(e.deltaY)>Math.abs(e.deltaX)?e.deltaY:e.deltaX*(rtl()?-1:1),n=performance.now();if(Math.abs(v)<8||n<lk)return;lk=n+900;go(goal+Math.sign(v))},{passive:true});
+addEventListener('keydown',e=>{if(D.open)return;const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(goal+(rtl()?-d:d))}});
+let lk=0;addEventListener('wheel',e=>{if(D.open)return;const v=Math.abs(e.deltaY)>Math.abs(e.deltaX)?e.deltaY:e.deltaX*(rtl()?-1:1),n=performance.now();if(Math.abs(v)<8||n<lk)return;lk=n+900;go(goal+Math.sign(v))},{passive:true});
 // Swipe to walk, touch the water to make ripples
 let pd=null;const wet=(x,y,p,r)=>{if(rtl())x=w-x;for(const b of water)if(b.seen())b.drop(x,y,p,r)};
-addEventListener('pointerdown',e=>{if(e.target.closest('a,button,#line'))return;pd={x:e.clientX,y:e.clientY,t,lx:e.clientX};wet(e.clientX,e.clientY,2.2,2.8)});
+addEventListener('pointerdown',e=>{if(e.target.closest('a,button,#line,dialog'))return;pd={x:e.clientX,y:e.clientY,t,lx:e.clientX};wet(e.clientX,e.clientY,2.2,2.8)});
 addEventListener('pointermove',e=>{if(e.clientY>wT&&e.clientY<wB&&!(e.pointerType==='touch'&&!pd))wet(e.clientX,e.clientY,.32,2);if(!pd)return;const d=(pd.x-e.clientX)*(rtl()?-1:1);if(pd.y>wT&&pd.y<wB&&e.pointerType!=='touch')return;if(!drag&&Math.abs(d)>12)drag={t};if(drag)drag.t=pd.t+cl(d/(w*(ph?.9:.5)),-1.1,1.1)});
 const end=e=>{if(drag){const d=drag.t-pd.t;drag=null;go(Math.abs(d)>.12?Math.round(pd.t/SP)+Math.sign(d):goal)}pd=null};addEventListener('pointerup',end);addEventListener('pointercancel',end);
-addEventListener('resize',size);still.addEventListener('change',()=>dirty=1);words();size();document.fonts&&document.fonts.ready.then(()=>dirty=1);requestAnimationFrame(frame);
+addEventListener('resize',()=>{size();fit()});still.addEventListener('change',()=>dirty=1);words();size();document.fonts&&document.fonts.ready.then(()=>{dirty=1;fit()});requestAnimationFrame(frame);
 }

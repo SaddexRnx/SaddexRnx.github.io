@@ -25,6 +25,6 @@ Du HTML, du CSS et du JavaScript, sans suivi. Les textes et les liens des projet
 
 ## Contact
 
-Un problème, une idée ? Écrivez-moi sur **[Telegram : @Saddex_x](https://t.me/Saddex_x)**.
+Un problème, une idée ? Écrivez-moi sur **[Telegram : @Saddex_x](https://t.me/Saddex_x)** ou à [renanesaddek@gmail.com](mailto:renanesaddek@gmail.com).
 
 Fait par [Saddek Renane](https://github.com/SaddexRnx), développeur algérien installé à Doha.

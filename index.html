@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>Saddek Renane, software from Algiers to Doha</title>
-<meta name="description" content="Saddek Renane builds software. Walk with a small camel caravan from Algiers to Doha and meet eleven projects along the way.">
+<meta name="description" content="Saddek Renane builds software. Walk with a small camel caravan from Algiers to Doha and meet twelve projects along the way.">
 <link rel="canonical" href="https://sdxrnx.xyz/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sdxrnx.xyz/">
 <meta property="og:title" content="Saddek Renane, software from Algiers to Doha">
-<meta property="og:description" content="Eleven projects on a walk across a living desert. In English, French and Arabic.">
-<meta property="og:image" content="https://sdxrnx.xyz/preview.jpg">
+<meta property="og:description" content="Twelve projects on a walk across a living desert. In English, French and Arabic.">
+<meta property="og:image" content="https://sdxrnx.xyz/preview.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#9fd0df">
@@ -48,21 +48,36 @@ h1{font-size:clamp(50px,7.6vw,108px)}h2{font-size:clamp(35px,4.7vw,66px)}
 .stop h3{font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.25;margin:16px 0 8px}
 .stop p{max-width:44ch;text-wrap:pretty}.lead{font-size:clamp(18px,1.6vw,22px);margin-top:16px}
 .a{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;margin-top:18px}
-.a a{color:inherit;text-underline-offset:5px;font-weight:600;display:inline-flex;min-height:46px;align-items:center}
-.a .go{gap:.35em;background:var(--t);color:var(--b,#fff);padding:0 22px;border-radius:23px;text-decoration:none}
+.a a,.a button{color:inherit;background:none;border:0;font:inherit;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:5px;font-weight:600;display:inline-flex;min-height:46px;align-items:center}
+.a .go.go{gap:.35em;background:var(--t);color:var(--b,#fff);padding:0 22px;border-radius:23px;text-decoration:none}
 #nx{bottom:max(24px,env(safe-area-inset-bottom));display:flex;gap:10px}
 #nx button{height:54px;border-radius:27px;border:0;background:#fffaf0;color:#2c1420;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:600;padding:0 24px;transition:transform .2s}
-#nx button:first-child{width:54px;padding:0}#nx button:active{transform:scale(.95)}#nx button:disabled{opacity:.4;cursor:default}
+#nx button:first-child{width:54px;padding:0}#al{order:3}#nx button:active{transform:scale(.95)}#nx button:disabled{opacity:.4;cursor:default}
 #nx svg{width:20px}[dir=rtl] #nx svg{transform:scaleX(-1)}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
-@media(max-width:700px){nav{gap:8px}#line{margin-inline:14px 18px}.me span,.city{display:none}.stop{top:80px}.stop p{font-size:17px;line-height:1.42}.stop h3{margin:12px 0 6px}.a{margin-top:10px}#nx{inset-inline-end:20px}#nx button:last-child{flex:1}#lang button{min-width:40px}}
+.shot{position:absolute;top:0;inset-inline-start:calc(100% + 4vw);width:min(85vw - 100%,78vh);padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px}
+.shot img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 18px 50px rgba(30,10,30,.32)}
+dialog{border:0;padding:clamp(20px,4vw,48px);margin:auto;width:min(1180px,100vw);max-width:none;height:100dvh;max-height:none;overflow:auto;overscroll-behavior:contain;background:#1a2054;color:#fff8ec;--t:#ffc928;--b:#241a10}
+dialog.one{width:min(860px,100vw)}dialog::backdrop{background:rgba(10,12,40,.72)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}.top h2{font-size:clamp(32px,4vw,52px)}
+.x{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:#fff8ec;color:#1a2054;cursor:pointer;display:grid;place-items:center}.x svg{width:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.grid button{display:grid;align-content:start;gap:8px;padding:0 0 18px;border:0;border-radius:16px;overflow:hidden;background:#2a3270;color:inherit;font:inherit;text-align:start;cursor:pointer;transition:background .2s}.grid button:hover{background:#37408a}
+.grid img{width:100%;height:auto;display:block}.grid span{padding-inline:16px;line-height:1.35}.grid .n{font-weight:700;font-size:20px;gap:10px;margin-top:8px}.grid i{width:34px}
+.one>img{display:block;width:100%;height:auto;border-radius:14px;margin-top:22px}.one>.lead{margin:0;font-weight:600}.one>p{max-width:62ch;margin-top:18px}.story{display:grid;gap:22px;margin:28px 0 8px}.story h3{font-size:22px;color:#ffc928;margin-bottom:4px}.story p{max-width:62ch}
+@media(min-width:701px){.stop{width:min(580px,44vw)}.stop:first-child,.stop:last-child{width:min(620px,60vw)}}
+@media(max-width:700px){nav{gap:8px}#line{margin-inline:14px 18px}.me span,.city{display:none}.stop{top:80px;bottom:35.5dvh;display:flex;flex-direction:column;align-items:flex-start}.shot{position:static;flex:0 1 220px;min-height:0;width:100%;margin-top:14px;overflow:hidden}.shot.no{display:none}.shot img{height:100%;object-fit:cover;object-position:top;box-shadow:none}#al{width:54px;padding:0!important}#al span{display:none}dialog{padding-bottom:40px}.stop p{font-size:17px;line-height:1.42}.stop h3{margin:12px 0 6px}.a{margin-top:10px}#nx{inset-inline-end:20px}#nx button:last-child{flex:1}#lang button{min-width:40px}}
 @media(max-height:620px){.stop{top:70px}h1{font-size:46px}.stop p{font-size:16px}}
+@media(max-width:700px){#nx button{white-space:nowrap;font-size:17px;padding:0 12px}}
+@media(max-width:700px) and (max-height:740px){.stop{top:72px;bottom:32dvh}.n i{width:38px}h2{font-size:31px}.stop h3{font-size:18px;margin:8px 0 4px}.stop p{font-size:15.5px;line-height:1.36}.a{margin-top:6px}.a a,.a button{min-height:42px;font-size:16px}.shot{margin-top:8px;flex-basis:140px}}
+@media(min-width:701px) and (max-height:450px){.stop{top:58px}h1{font-size:38px}h2{font-size:28px}.n i{width:34px}.stop h3{font-size:17px;margin:6px 0 2px}.stop p{font-size:14.5px;line-height:1.35}.a{margin-top:4px;font-size:15px}.a a,.a button{min-height:40px}#nx{bottom:10px}#nx button{height:42px}#nx button:first-child{width:42px}}
 @media(prefers-reduced-motion:reduce){*,*::after{transition:none!important}}
 </style></head><body>
 <canvas id="c" aria-hidden="true"></canvas>
 <nav><button class="me" type="button" aria-label="sdxrnx"></button><span class="city"></span><div id="line"><div id="orb"></div></div><span class="city"></span>
 <div id="lang"><button type="button" data-l="en">EN</button><button type="button" data-l="fr">FR</button><button type="button" data-l="ar" style="font-family:Alexandria">ع</button></div></nav>
 <main id="m" aria-live="polite"></main>
-<div id="nx"><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 4 7 12l8 8"/></svg></button><button type="button"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m9 4 8 8-8 8"/></svg></button></div>
-<noscript><div class="stop on" style="visibility:visible;opacity:1"><h1>Saddek Renane</h1><ul><li><a href="https://wagfa.app">Wagfa</a>: My own business: order from your car</li><li><a href="https://adelahrncalova.netlify.app">Adéla</a>: Freelance work: a model’s portfolio</li><li><a href="https://kayn.sdxrnx.xyz">Kayn</a>: A live map of Algeria</li><li><a href="https://toolt.sdxrnx.xyz">To_olT</a>: Every file tool on one page</li><li><a href="https://sift.sdxrnx.xyz">Sift</a>: The posting, not the repost</li><li><a href="https://kc.sdxrnx.xyz">KC</a>: One inbox for shops at home</li><li><a href="https://tooltik.sdxrnx.xyz">ToolTik</a>: Feed the cat a video</li><li><a href="https://aitools.sdxrnx.xyz">AI Tools Directory</a>: Find a tool by what it does</li><li><a href="https://tabs.sdxrnx.xyz">TabBankruptcy</a>: Close every tab, lose nothing</li><li><a href="https://threads.sdxrnx.xyz">Reddit Power Toolkit</a>: A map of any long thread</li><li><a href="https://plyrxio.sdxrnx.xyz">Plyrxio</a>: A player that reads the subtitles</li></ul><p><a href="https://t.me/Saddex_x">Telegram</a> <a href="https://github.com/SaddexRnx">GitHub</a></p></div></noscript>
-<script src="projects.js?v=2"></script><script src="words.js?v=2"></script><script src="scene.js?v=2"></script></body></html>
+<div id="nx"><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 4 7 12l8 8"/></svg></button><button type="button" id="al" data-all><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span></span></button><button type="button"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m9 4 8 8-8 8"/></svg></button></div>
+<dialog id="d"></dialog>
+<noscript><div class="stop on" style="visibility:visible;opacity:1"><h1>Saddek Renane</h1><ul><li><a href="https://wagfa.app">Wagfa</a>: My own business: order from your car</li><li><a href="https://adelahrncalova.netlify.app">Adéla</a>: Freelance work: a model’s portfolio</li><li><a href="https://kayn.sdxrnx.xyz">Kayn</a>: A live map of Algeria</li><li><a href="https://wilayas.sdxrnx.xyz">Wilayas</a>: Every address in Algeria</li><li><a href="https://toolt.sdxrnx.xyz">To_olT</a>: Every file tool on one page</li><li><a href="https://sift.sdxrnx.xyz">Sift</a>: The posting, not the repost</li><li><a href="https://kc.sdxrnx.xyz">KC</a>: One inbox for shops at home</li><li><a href="https://tooltik.sdxrnx.xyz">ToolTik</a>: Feed the cat a video</li><li><a href="https://aitools.sdxrnx.xyz">AI Tools Directory</a>: Find a tool by what it does</li><li><a href="https://tabs.sdxrnx.xyz">TabBankruptcy</a>: Close every tab, lose nothing</li><li><a href="https://threads.sdxrnx.xyz">Reddit Power Toolkit</a>: A map of any long thread</li><li><a href="https://plyrxio.sdxrnx.xyz">Plyrxio</a>: A player that reads the subtitles</li></ul><p><a href="https://t.me/Saddex_x">Telegram</a> <a href="mailto:renanesaddek@gmail.com">Email</a> <a href="https://github.com/SaddexRnx">GitHub</a></p></div></noscript>
+<script src="projects.js?v=3"></script><script src="words.js?v=3"></script><script src="scene.js?v=3"></script></body></html>

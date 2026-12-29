@@ -19,7 +19,7 @@
   <img src="preview.jpg" width="100%" alt="The portfolio">
 </p>
 
-Press the button and a small camel caravan walks from Algiers in the morning to Doha at night. There is one project at every stop. The camels lie down and sleep when it gets dark, and you can touch the lakes to make ripples. The site is in English, French and Arabic, and in Arabic the whole journey runs from right to left.
+Press the button and a small camel caravan walks from Algiers in the morning to Doha at night. There is one project at every stop, with a picture of it. **All projects** shows the twelve together, and the last stop is where to write to me. The camels lie down and sleep when it gets dark, and you can touch the lakes to make ripples. The site is in English, French and Arabic, and in Arabic the whole journey runs from right to left.
 
 Plain HTML, CSS and JavaScript. No framework, no build step, no tracking. GitHub Pages serves the `main` branch as it is.
 
@@ -28,6 +28,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no tracking. GitHub
 | `projects.js` | Project names, links and logos, with the English texts |
 | `words.js` | The French and Arabic texts, and every button |
 | `scene.js` | The desert: sky, dunes, water, camels, birds and the walk itself |
+| `shots/` | A picture of every project |
 | `privacy/` | Privacy page for Algerio |
 
 To run it on your computer:
@@ -38,6 +39,6 @@ python3 -m http.server 8000
 
 ## Contact
 
-Found a bug, or want to talk about it? Write to me on **[Telegram: @Saddex_x](https://t.me/Saddex_x)**.
+Found a bug, or want to talk about it? Write to me on **[Telegram: @Saddex_x](https://t.me/Saddex_x)** or at [renanesaddek@gmail.com](mailto:renanesaddek@gmail.com).
 
 Built by [Saddek Renane](https://github.com/SaddexRnx), a developer from Algeria living in Doha.
